@@ -37,6 +37,14 @@ CSV + Markdown, works offline.
 
 **Full kit →** https://2389793157334.gumroad.com/l/ai-search-citation-tracker
 
+## More from the same maker
+
+- **BaroTool — free Korean calculators & converters:** 16 free calculators (payroll, tax, real estate, business), a statement-to-Excel converter and a used-goods price helper → https://atoz3190-collab.github.io/barotool-kr/
+- **AI assistant comparison hub (Korean):** Pickle, Muse, Bird, Keyring, vooy and Hark — official invite links, invite codes and a side-by-side comparison → https://atoz3190-collab.github.io/ai-assistant-hub/
+- **Littly shop (NIAOFFICE direct shop, Korean):** no-install web apps and Excel automation kits for small businesses and office workers → https://litt.ly/niaoffice
+- **NIA CREW G1 official link hub:** https://atoz3190-collab.github.io/
+- **Agensi.io (free SKILL.md skills):** free AI skills by the same creator → https://www.agensi.io/creators/cross-z-evol
+
 ## License
 
 MIT for the starter files in this repo. The full kit is sold separately on Gumroad; please don't redistribute the paid files.
